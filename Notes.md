@@ -8,14 +8,14 @@ Welcome to the IS373 wiki!
 
 **Topics to cover:**
 
-**Sebastian: **
+**Sebastian:**
 - Ubuntu for Mac
 - [Docker vs Kubernetes](https://github.com/kl63/IS373/wiki/Kubernetes-and-Docker)
 - [Virtualization vs. Containerization](https://github.com/kl63/IS373/wiki/Virtualization-vs.-Containerization)
 - [Scaling](https://github.com/kl63/IS373/wiki/Scaling) 
 
 
-Kevin: 
+**Kevin:** 
 - [Kernel](https://github.com/kl63/IS373/wiki/Kernel)
 - [Containerization](https://github.com/kl63/IS373/wiki/Containerization)
 - [Docker vs Kubernetes](https://github.com/kl63/IS373/wiki/Kubernetes-and-Docker)

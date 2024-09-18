@@ -7,7 +7,17 @@ Welcome to the IS373 wiki!
 - QA
 
 **Topics to cover:**
-- containerization,
 - Ubuntu for Mac,
 - Docker vs Kubernetes
+- Cont vs Virt
+- Scaling 
+
+- Kernel
+- Cont
+- Docker
+- Threading 
+- 12 factor
+
+
+
 

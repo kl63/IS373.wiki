@@ -1,7 +1,7 @@
 Welcome to the IS373 wiki!
 
 
-**branches:**
+**Branches:**
 - main,
 - develop,
 - QA

@@ -1,12 +1,12 @@
-Welcome to the IS373 wiki!
+Welcome to the IS373 Sports CMS wiki!
 
 
-**Branches:**
+# Branches
 - main,
 - develop,
 - QA
 
-**Topics to cover:**
+# Topics to cover:
 
 **Sebastian:**
 - [Ubuntu for Mac](https://github.com/kl63/IS373/wiki/Ubuntu-for-Mac)

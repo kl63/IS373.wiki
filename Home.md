@@ -23,5 +23,10 @@ Welcome to the IS373 wiki!
 - [The Twelve Factors](https://github.com/kl63/IS373/wiki/The-Twelve-Factors)
 
 
+#Agile Docs
+[First Draft] (https://github.com/kl63/IS373/wiki/Sports-CMS-Agile-Doc-%5BDraft%5D)
+
+
+
 
 
